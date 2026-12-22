@@ -2,6 +2,8 @@
 
 A Mage addon for **EllesmereUI DataBars** in World of Warcraft Retail. One Broker Plugin block puts your personal **Teleport** list and your group **Portal** list side by side on the bar. Click either spell to open just its destinations, then click a city to cast.
 
+> **Arcanum Travel is an independently developed community addon compatible with EllesmereUI DataBars.** It is not affiliated with, endorsed by, or maintained by the EllesmereUI development team.
+
 [Download Arcanum Travel v0.1.2](https://github.com/Ozanaltin/ArcanumTravel/raw/refs/heads/main/downloads/ArcanumTravel-0.1.2.zip) · [Report an issue](https://github.com/Ozanaltin/ArcanumTravel/issues)
 
 ## Set up the block
@@ -34,4 +36,4 @@ Click the other spell to switch lists. Click the same spell again, press Escape,
 
 Built for WoW Retail 12.1.7 and tested with EllesmereUI DataBars 10.2.3. DataBars supplies LibDataBroker. The addon reads the DataBars layout and theme to display both spells. It makes no edits to EllesmereUI files, profiles, action bars, or keybindings.
 
-Arcanum Travel is an independent community addon by Ozanarath. For bugs, include your WoW and EllesmereUI versions, your display settings, and what happened when you clicked the block.
+For support, [report an issue to Ozanarath](https://github.com/Ozanaltin/ArcanumTravel/issues). Include your WoW and EllesmereUI versions, your display settings, and what happened when you clicked the block.
