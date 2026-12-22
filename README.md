@@ -37,3 +37,9 @@ Click the other spell to switch lists. Click the same spell again, press Escape,
 Built for WoW Retail 12.1.7 and tested with EllesmereUI DataBars 10.2.3. DataBars supplies LibDataBroker. The addon reads the DataBars layout and theme to display both spells. It makes no edits to EllesmereUI files, profiles, action bars, or keybindings.
 
 For support, [report an issue to Ozanarath](https://github.com/Ozanaltin/ArcanumTravel/issues). Include your WoW and EllesmereUI versions, your display settings, and what happened when you clicked the block.
+
+## Support Arcanum Travel
+
+Tips go to Ozanarath for developing Arcanum Travel independently. This page supports Arcanum Travel only.
+
+[☕ Buy me a coffee](https://buymeacoffee.com/ozanaltin)
