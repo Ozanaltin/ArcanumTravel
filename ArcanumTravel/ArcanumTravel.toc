@@ -1,0 +1,12 @@
+## Interface: 120107
+## Title: |cffb266e6Arcanum|r Travel
+## Notes: Mage Teleport and Portal spells in a single LibDataBroker plugin. Open with /atravel.
+## Author: Ozanarath
+## Version: 0.1.2
+## IconTexture: 135763
+## OptionalDeps: EllesmereUIDataBars, LibDataBroker-1.1
+
+Spellbook.lua
+Menu.lua
+DataBars.lua
+Broker.lua
